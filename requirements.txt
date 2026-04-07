@@ -1,0 +1,10 @@
+# requirements.txt
+torch>=2.0.0
+transformers>=4.40.0
+sentence-transformers>=2.7.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+datasets>=2.18.0
+accelerate>=0.27.0
